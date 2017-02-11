@@ -15,5 +15,5 @@ Töö toimub enamjaolt individuaalselt, kuid meeskond kohtub vähemalt kord näd
 Meeskonna rollijaotuses puudub üks keskne juht. Samas on igal suuremal tööülesannete plokil (või ka funktsionaalsusel) konkreetne vastutaja, kes jälgib, et selle teema ülesanded saaksid täidetud. Kuna projektiga on seotud ka veebirakenduse idee autorid, kes on huvitatud antud rakenduse ellu viimisest, siis nö. kliendisuhetega tegeleb meeskonnas Marge Seppo.
 
 ## Projekti ajatelg
-[[kidsa/images/Ajatelg.png]]
+[[/images/Ajatelg.png]]
 
