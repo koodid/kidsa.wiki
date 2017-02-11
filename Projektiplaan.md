@@ -17,11 +17,4 @@ Meeskonna rollijaotuses puudub üks keskne juht. Samas on igal suuremal tööül
 ## Projekti ajatelg
 <center>[![Ajatelg](https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png)](https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png)</center>
 
-<a href="https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png" class="without-caption image-link">
-  <img src="https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png" width=100% height=100% />  
-</a>
-<br/>
-<a href="https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png" data-source="https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png" class="with-caption image-link" title="The caption">
-  <img src="https://github.com/koodid/kidsa/blob/master/images/Ajatelg.png" width=100% height=100% />  
-</a>
 
