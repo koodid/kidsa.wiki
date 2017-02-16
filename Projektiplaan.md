@@ -1,8 +1,8 @@
 ## Kasutatavad tehnoloogiad ja kodeerimiskeeled
 
-Tehnoloogiad:...  
+Tehnoloogiad: CodeIgniter, jQuery, MySQL.
 
-Keeled: XHTML, PHP, CSS, MySQL
+Keeled: XHTML, PHP, CSS, SQL, Javascript.
 
 ## Meeskonna töö ja liikmete rollide kirjeldus
 
