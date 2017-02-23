@@ -1,6 +1,6 @@
 ## Kasutatavad tehnoloogiad ja kodeerimiskeeled
 
-Tehnoloogiad: CodeIgniter, jQuery, MySQL.
+Tehnoloogiad: CodeIgniter, jQuery, MySQL, Bootstrap.
 
 Keeled: XHTML, PHP, CSS, SQL, Javascript.
 
