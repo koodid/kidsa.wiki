@@ -1,18 +1,8 @@
-Hindamiseks esitatud:
+Tehtud tööd:
 ## 1. etapp
-* 1.10. Koodirepositoorium
-* 2.10. Prototüüp
-* 3.5.  Testkeskkond
+* 1.10. [Koodirepositoorium](https://github.com/koodid/kidsa)
 * 3.6.  [Projektiplaan](https://github.com/koodid/kidsa/wiki/Projektiplaan)
+* Kasutuslood
+* 2.10. [Prototüüp](https://github.com/koodid/kidsa/wiki/Protot%C3%BC%C3%BCp)
+* 3.5.  Testkeskkond
 
-## 2. etapp
-
-## 3. etapp
-
-## 4. etapp
-
-## 5. etapp
-
-## 6. etapp
-
-## 7. etapp
