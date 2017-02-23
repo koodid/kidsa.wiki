@@ -15,7 +15,7 @@ Töö toimub enamjaolt individuaalselt, kuid meeskond kohtub vähemalt kord näd
 Meeskonna rollijaotuses puudub üks keskne juht. Samas on igal suuremal tööülesannete plokil (või ka funktsionaalsusel) konkreetne vastutaja, kes jälgib, et selle teema ülesanded saaksid täidetud. Kuna projektiga on seotud ka veebirakenduse idee autorid, kes on huvitatud antud rakenduse ellu viimisest, siis nö. kliendisuhetega tegeleb meeskonnas Marge Seppo.
 
 ## Veebirakenduse tegevus- ja ajakava koos planeeritud punktiarvestusega
-![Project Plan](https://github.com/koodid/kidsa/blob/master/images/ProjectPlan.png)
+[![Project Plan](https://github.com/koodid/kidsa/blob/master/images/ProjectPlan.png)](https://www.dropbox.com/s/webzq3ywrolodiy/ProjectPlan_.jpg?dl=0)
 
 Tabelis on näha planeeritud lahendusvõtted ja ülesanded ning planeeritud tähtaeg nende täitmiseks. Konkreetsete etappide juures näitavad punasega märgitud lahtrid ainekursuse raames püstitatud tähtaegu. Kuupäevaliselt on ära märgitud meie esialgse plaani järgi ajad, mil soovime konkreetse lahendusvõtte esmases ulatuses ellu viia. Sõltuvalt lahenduse esitamise enneaegsusest on kalkuleeritud ka maksimaalne punktitulemus, mis meil plaanipärase tegevuse juures võimalik saada on.
 
