@@ -13,10 +13,12 @@
 1. … soovi korral oma kontot kustutada, et ma saaksin soovi korral kõik oma kirjed ja andmed veebirakenduses kustutada.
 1. … märkida ära kõige rohkem mulle meeldinud teiste postitused, et ma saaksin hea ütluse ära märkida ning ütlejat tunnustada.
 1. … oma konto alt leida kõik minu poolt meeldivaks märgitud postitused, et hiljem neid lihtsalt leida ja taaslugeda.
+
 ### Veebirakenduse **külastajana** tahan ma … :
 1. … aru saada, mis veebirakendusega on tegu, et ma teaksin, kas ma soovin end sinna registreerida või mitte.
 1. … näha ja lugeda laste huvitavaid ütlusi erinevatel teemadel, et kasutada seda oma töös (nt. ajakirjanikud) või lihtsalt oma aega sisustada.
 1. … märkida ära kõige rohkem mulle meeldinud teiste postitused, et ma saaksin hea ütluse ära märkida ning ütlejat tunnustada.
+
 ### Veebirakenduse **kasutajana** tahan ma … :
 1. … valida mis keeles mulle veebirakendus kuvatakse, et veebirakendus oleks mulle arusaadav.
 
