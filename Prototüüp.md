@@ -21,11 +21,11 @@ Prototüüp on loodud programmi WireframeSketcher abil.
 
 ![userhome](https://raw.githubusercontent.com/koodid/kidsa/master/images/userhome.PNG)
 
-* Postituse vaatamine (kui vajutada enda või mõne avaliku postituse peale, siis avaneb postitus suures plaanis koos lisavõimalustega nagu jagamine ja postituse likemine).
+* Postituse vaatamine (kui vajutada enda või mõne avaliku postituse peale, siis avaneb postitus suures plaanis koos lisavõimalustega nagu jagamine ja postituse meeldivaks märkimine).
 
 ![post](https://raw.githubusercontent.com/koodid/kidsa/master/images/postview.PNG)
 
-* Kasutajale meeldivad postitused (kasutaja saab menüüst valida talle meeldinud postitused, kus kuvatakse kõik postitused, mida kasutaja on likenud).
+* Kasutajale meeldivad postitused (kasutaja saab menüüst valida talle meeldinud postitused, kus kuvatakse kõik postitused, mille kasutaja on märkinud meeldinuks).
 
 ![liked](https://raw.githubusercontent.com/koodid/kidsa/master/images/likedposts.PNG)
 
