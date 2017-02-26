@@ -2,7 +2,7 @@
 
 Tehnoloogiad: CodeIgniter, jQuery, MySQL, Bootstrap.
 
-Keeled: XHTML, PHP, CSS, SQL, Javascript.
+Keeled: HTML, PHP, CSS, SQL, Javascript.
 
 ## Meeskonna töö ja liikmete rollide kirjeldus
 
