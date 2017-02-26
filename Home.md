@@ -1,5 +1,5 @@
-Tehtud tööd:
-## 1. etapp
+# Tehtud tööd:
+## [1. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-1)
 * 1.6. Interaktiivne abiinfo
 * 1.10. [Koodirepositoorium](https://github.com/koodid/kidsa)
 * 2.8. Mitmekeelne kasutajaliides
