@@ -3,6 +3,6 @@ Tehtud tööd:
 * 1.10. [Koodirepositoorium](https://github.com/koodid/kidsa)
 * 2.8. Mitmekeelne kasutajaliides
 * 2.10. [Prototüüp](https://github.com/koodid/kidsa/wiki/Protot%C3%BC%C3%BCp)
-* 3.5.  Testkeskkond(http://kidsa.cs.ut.ee/)
+* 3.5.  [Testkeskkond](http://kidsa.cs.ut.ee/)
 * 3.6.  [Projektiplaan](https://github.com/koodid/kidsa/wiki/Projektiplaan)
 * [Kasutuslood](https://github.com/koodid/kidsa/wiki/Kasutuslood)
