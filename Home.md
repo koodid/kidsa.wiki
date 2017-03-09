@@ -7,3 +7,6 @@
 * 3.5.  [Testkeskkond](http://kidsa.cs.ut.ee/)
 * 3.6.  [Projektiplaan (22.02.2017)](https://github.com/koodid/kidsa/wiki/Projektiplaan)
 * [Kasutuslood](https://github.com/koodid/kidsa/wiki/Kasutuslood)
+
+## 2. etapp
+* ...
