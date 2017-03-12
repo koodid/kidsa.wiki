@@ -9,4 +9,12 @@
 * [Kasutuslood](https://github.com/koodid/kidsa/wiki/Kasutuslood)
 
 ## 2. etapp
-* ...
+* 1.1. Andmete salvestamine andmebaasi. Andmebaasi
+* 1.2. Andmebaasi andmete esitamine
+* 1.3. Agregeeritud andmete esitamine
+* 1.4. Javascriptiga lehe muutmine. [Link koodile](https://github.com/koodid/kidsa/commit/5bc841a4976dd2710caadbaa08f81e436028a551#diff-f895764f751c94a567a8ff4f62ba63b0)
+* 1.8. Log-in järel näidatakse soovitud lehte
+* 2.3. Autentimine (Facebook)
+* 2.5. Veebilehel sisu esitamine kaardil
+* 2.9. Autentinutele sisu
+
