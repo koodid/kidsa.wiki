@@ -8,7 +8,7 @@
 * 3.6.  [Projektiplaan (22.02.2017)](https://github.com/koodid/kidsa/wiki/Projektiplaan)
 * [Kasutuslood](https://github.com/koodid/kidsa/wiki/Kasutuslood)
 
-## 2. etapp
+## [2. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-2)
 * 1.1. Andmete salvestamine andmebaasi: kasutaja registreerimine, kasutajale laste lisamine, postituste lisamine, parooli muutmine ([andmebaas](https://github.com/koodid/kidsa/blob/master/kidsadb_v5_2.sql))
 * 1.2. Andmebaasi andmete esitamine: kasutaja laste postituste kuvamine kasutaja "Minu postitused" lehel.
 * 1.3. Agregeeritud andmete esitamine: kasutaja laste postituste arvu summeerimine laste kaupa ja kuvamine kasutaja "Minu postitused" lehel.
