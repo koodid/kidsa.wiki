@@ -9,12 +9,12 @@
 * [Kasutuslood](https://github.com/koodid/kidsa/wiki/Kasutuslood)
 
 ## 2. etapp
-* 1.1. Andmete salvestamine andmebaasi. Andmebaasi
-* 1.2. Andmebaasi andmete esitamine
-* 1.3. Agregeeritud andmete esitamine
-* 1.4. Javascriptiga lehe muutmine. [Link koodile](https://github.com/koodid/kidsa/commit/5bc841a4976dd2710caadbaa08f81e436028a551#diff-f895764f751c94a567a8ff4f62ba63b0)
-* 1.8. Log-in järel näidatakse soovitud lehte
+* 1.1. Andmete salvestamine andmebaasi: kasutaja registreerimine, kasutajale laste lisamine, postituste lisamine, parooli muutmine ([andmebaas](https://github.com/koodid/kidsa/blob/master/kidsadb_v5_2.sql))
+* 1.2. Andmebaasi andmete esitamine: kasutaja laste postituste kuvamine kasutaja "Minu postitused" lehel.
+* 1.3. Agregeeritud andmete esitamine: kasutaja laste postituste arvu summeerimine laste kaupa ja kuvamine kasutaja "Minu postitused" lehel.
+* 1.4. Javascriptiga lehe muutmine: registreerimisel teavitatakse punase kastiga juhtu, mil teistkordselt esitatud parool ei ühti esimese parooliga [Link koodile](https://github.com/koodid/kidsa/commit/5bc841a4976dd2710caadbaa08f81e436028a551#diff-f895764f751c94a567a8ff4f62ba63b0)
+* 1.8. Log-in järel näidatakse soovitud lehte 
 * 2.3. Autentimine (Facebook)
 * 2.5. Veebilehel sisu esitamine kaardil
-* 2.9. Autentinutele sisu
+* 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtav Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
