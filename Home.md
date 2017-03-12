@@ -16,5 +16,5 @@
 * 1.8. Log-in järel näidatakse soovitud lehte 
 * 2.3. Autentimine (Facebook)
 * 2.5. Veebilehel sisu esitamine kaardil
-* 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtav Minu postitused, Minu lapsed, Seaded ja Logi välja.
+* 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtavad Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
