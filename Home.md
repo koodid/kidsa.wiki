@@ -19,6 +19,7 @@
 * 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtavad Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
 ## 3. etapp
+* 1.9. CDN & local
 * 2.4. AJAX
 * 2.6. Võrguühenduseta kasutatav
 
