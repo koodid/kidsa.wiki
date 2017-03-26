@@ -18,3 +18,7 @@
 * 2.5. Veebilehel sisu esitamine kaardil
 * 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtavad Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
+## 3. etapp
+* 2.4. AJAX
+* 2.6. Võrguühenduseta kasutatav
+
