@@ -23,5 +23,6 @@
 * 1.9. CDN & local
 * 2.4. AJAX
 * 2.6. Võrguühenduseta kasutatav
+* 2.7. XML-põhiste keelte kooskasutus
 * Lisatud funktsionaalsused: avalikul esilehel kuvatakse andmebaasis olevaid postitusi, kasutaja Minu lapsed lehel näeb oma registreeritud lapsi, postitusi saab teha ka võrguühenduseta.
 
