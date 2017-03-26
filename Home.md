@@ -19,11 +19,11 @@
 * 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtavad Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
 ## [3. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-3)
-* 1.5. Leheosade hilisem laadimine ([esilehe postitused](https://github.com/koodid/kidsa/blob/etapp-3/css/post.xsl) ja [piltide hilisem laadimine](https://github.com/koodid/kidsa/blob/master/js/delaycontent.js))
+* 1.5. Leheosade hilisem laadimine ([esilehe postitused](https://github.com/koodid/kidsa/blob/etapp-3/application/views/post_xml.php) ja [piltide hilisem laadimine](https://github.com/koodid/kidsa/blob/master/js/delaycontent.js))
 * 1.9. CDN & local ([link](https://github.com/koodid/kidsa/blob/etapp-3/js/fallback-load.js))
 * 2.4. AJAX
 * 2.6. Võrguühenduseta kasutatav ([link](https://github.com/koodid/kidsa/blob/etapp-3/js/postoffline.js))
-* 2.7. XML-põhiste keelte kooskasutus ([link](https://github.com/koodid/kidsa/blob/etapp-3/application/views/post_xml.php))
+* 2.7. XML-põhiste keelte kooskasutus ([link](https://github.com/koodid/kidsa/blob/etapp-3/css/post.xsl))
 * Lisatud funktsionaalsused: avalikul esilehel kuvatakse andmebaasis olevaid postitusi, kasutaja Minu lapsed lehel näeb oma registreeritud lapsi, postitusi saab teha ka võrguühenduseta.
 * WCAG validaatoriga testitud: teadaolevad ning tõenäolised probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
