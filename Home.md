@@ -19,7 +19,9 @@
 * 2.9. Autentinutele sisu. Ainult registreeritud kasutaja jaoks on nähtavad Minu postitused, Minu lapsed, Seaded ja Logi välja.
 
 ## 3. etapp
+* 1.5. Leheosade hilisem laadimine
 * 1.9. CDN & local
 * 2.4. AJAX
 * 2.6. Võrguühenduseta kasutatav
+* Lisatud funktsionaalsused: avalikul esilehel kuvatakse andmebaasis olevaid postitusi, kasutaja Minu lapsed lehel näeb oma registreeritud lapsi, postitusi saab teha ka võrguühenduseta.
 
