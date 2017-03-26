@@ -21,7 +21,7 @@
 ## [3. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-3)
 * 1.5. Leheosade hilisem laadimine ([esilehe postitused](https://github.com/koodid/kidsa/blob/etapp-3/js/loadposts.js) ja [piltide hilisem laadimine](https://github.com/koodid/kidsa/blob/etapp-3/js/delaycontent.js))
 * 1.9. CDN & local ([link](https://github.com/koodid/kidsa/blob/etapp-3/js/fallback-load.js))
-* 2.4. AJAX. 
+* 2.4. AJAX 
   * AJAX on kasutusel, et laadida postitusi pealehele. Seda kutsub välja nii lehel kerimine kui ka nupu kasutamine. Andmed edastatakse [post_xml.php](https://github.com/koodid/kidsa/blob/etapp-3/application/views/post_xml.php) kirjeldatud XML struktuuris, ning sellest koostatakse XSLT abil HTML dokumendi elemendid.   
   * Valitud sai XML, sest sellest näidatava dokumendi koostamine oli lihtsam kui JSON korral.   
   * JSON on kasutusel võrguühenduseta postituste jaoks, siis ei olnud vaja dokumenti koostada ning andmete struktuur oli lihtne.
