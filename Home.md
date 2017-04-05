@@ -30,3 +30,5 @@
 * Lisatud funktsionaalsused: avalikul esilehel kuvatakse andmebaasis olevaid postitusi, kasutaja Minu lapsed lehel näeb oma registreeritud lapsi, postitusi saab teha ka võrguühenduseta.
 * WCAG validaatoriga testitud: teadaolevad ning tõenäolised probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
+## 4. etapp
+* ...
