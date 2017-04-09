@@ -36,7 +36,7 @@
 ## 4. etapp
 * 2.1. Andmete surumine
 * 2.2. Pangalink
-* 2.3. ID-kaardiga autentimine 
+* 3.1. ID-kaardiga autentimine 
 * Lisatud funktsionaalsused: 
   * Märksõna otsing avalike postituste hulgast.
   * Esilehel kuvatakse esimesed 10 postitust (ilma nupule vajutamata). Lisatud ka alternatiivne lahendus postituste kuvamiseks ka Internet Exploreris. 
