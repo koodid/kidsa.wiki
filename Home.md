@@ -33,7 +33,7 @@
   * Postitusi saab teha ka võrguühenduseta.
 * WCAG validaatoriga testitud: teadaolevad ning tõenäolised probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
-## 4. etapp
+## [4. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-4)
 * 2.1. Andmete surumine ([link1](https://github.com/koodid/kidsa/commit/152cf30f85f2e517775f26381546fdfdc8ef2fd6#diff-37f9081ed0a2816b47875f59cbebb750), [link2](https://github.com/koodid/kidsa/commit/6144d4ef7b01d9614f96f803a66c599ef2a73608#diff-db2d43d47007d9caf0f28615ad6c2218))
 * 2.2. Pangalink ([link1](https://github.com/koodid/kidsa/commit/707f50bf5e342e7caf7e0876f4e6c5fb2048b176#diff-6101a3b834fc885c9e8167d03453bca8), [link2](https://github.com/koodid/kidsa/commit/4c15437d1512094a7cea3c8583220697eec34cb6#diff-af1b216f4295cf4d05fa941052e1d82f))
 * 3.1. [ID-kaardiga autentimine](https://github.com/koodid/kidsa/commit/4d34397ea07d19a0fc003a7232fba042a900fa9d) 
