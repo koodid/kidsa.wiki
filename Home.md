@@ -36,7 +36,7 @@
 ## 4. etapp
 * 2.1. Andmete surumine
 * 2.2. Pangalink
-* 3.1. ID-kaardiga autentimine 
+* 3.1. [ID-kaardiga autentimine](https://github.com/koodid/kidsa/commit/4d34397ea07d19a0fc003a7232fba042a900fa9d) 
 * Lisatud funktsionaalsused: 
   * Märksõna otsing avalike postituste hulgast.
   * Esilehel kuvatakse esimesed 10 postitust (ilma nupule vajutamata). Lisatud ka alternatiivne lahendus postituste kuvamiseks ka Internet Exploreris. 
@@ -47,3 +47,5 @@
   * Uue konto loomisel kontrollitakse parooli ja teist korda sisestatud parooli vastavust.
   * Uue konto loomisel kontrollitakse e-maili aadressi valiidsust.
   * Kõik veateated on tõlgitud ka eesti keelde.
+* Lisatud sisukaart (WCAG)
+* * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
