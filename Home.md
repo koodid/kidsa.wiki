@@ -27,8 +27,23 @@
   * JSON on kasutusel võrguühenduseta postituste jaoks, siis ei olnud vaja dokumenti koostada ning andmete struktuur oli lihtne.
 * 2.6. Võrguühenduseta kasutatav ([link](https://github.com/koodid/kidsa/blob/etapp-3/js/postoffline.js))
 * 2.7. XML-põhiste keelte kooskasutus ([link](https://github.com/koodid/kidsa/blob/etapp-3/css/post.xsl))
-* Lisatud funktsionaalsused: avalikul esilehel kuvatakse andmebaasis olevaid postitusi, kasutaja Minu lapsed lehel näeb oma registreeritud lapsi, postitusi saab teha ka võrguühenduseta.
+* Lisatud funktsionaalsused: 
+  * Avalikul esilehel kuvatakse andmebaasis olevaid postitusi.
+  * Kasutaja Minu lapsed lehel näeb oma registreeritud lapsi.
+  * Postitusi saab teha ka võrguühenduseta.
 * WCAG validaatoriga testitud: teadaolevad ning tõenäolised probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
 ## 4. etapp
-* ...
+* 2.1. Andmete surumine
+* 2.2. Pangalink
+* 2.3. ID-kaardiga autentimine 
+* Lisatud funktsionaalsused: 
+  * Märksõna otsing avalike postituste hulgast.
+  * Esilehel kuvatakse esimesed 10 postitust (ilma nupule vajutamata). Lisatud ka alternatiivne lahendus postituste kuvamiseks ka Internet Exploreris. 
+  * Lapse ütluse juures kuvatakse lapse vanust.
+  * Uue lapse lisamisel on sünnipäeva lisamine kohustuslik.
+  * Lapse lisamisel kontrollitakse, et tegu oleks reaalse kuupäevaga.
+  * Uue konto loomisel kontrollitakse kasutajanime unikaalsust.
+  * Uue konto loomisel kontrollitakse parooli ja teist korda sisestatud parooli vastavust.
+  * Uue konto loomisel kontrollitakse e-maili aadressi valiidsust.
+  * Kõik veateated on tõlgitud ka eesti keelde.
