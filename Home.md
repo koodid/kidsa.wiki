@@ -34,18 +34,18 @@
 * WCAG validaatoriga testitud: teadaolevad ning tõenäolised probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
 ## 4. etapp
-* 2.1. Andmete surumine
-* 2.2. Pangalink
+* 2.1. Andmete surumine ([link1](https://github.com/koodid/kidsa/commit/152cf30f85f2e517775f26381546fdfdc8ef2fd6#diff-37f9081ed0a2816b47875f59cbebb750), [link2](https://github.com/koodid/kidsa/commit/6144d4ef7b01d9614f96f803a66c599ef2a73608#diff-db2d43d47007d9caf0f28615ad6c2218))
+* 2.2. Pangalink ([link1](https://github.com/koodid/kidsa/commit/707f50bf5e342e7caf7e0876f4e6c5fb2048b176#diff-6101a3b834fc885c9e8167d03453bca8), [link2](https://github.com/koodid/kidsa/commit/4c15437d1512094a7cea3c8583220697eec34cb6#diff-af1b216f4295cf4d05fa941052e1d82f))
 * 3.1. [ID-kaardiga autentimine](https://github.com/koodid/kidsa/commit/4d34397ea07d19a0fc003a7232fba042a900fa9d) 
 * Lisatud funktsionaalsused: 
-  * Märksõna otsing avalike postituste hulgast.
+  * Märksõna otsing avalike postituste hulgast ([link1](https://github.com/koodid/kidsa/commit/b679b4c5c35ce190e6aaba9a43f9d3a76270ca85), [link2](https://github.com/koodid/kidsa/commit/769ca5a4cc493a286f592c15cc9e1e9e082b9deb)).
   * Esilehel kuvatakse esimesed 10 postitust (ilma nupule vajutamata). Lisatud ka alternatiivne lahendus postituste kuvamiseks ka Internet Exploreris. 
-  * Lapse ütluse juures kuvatakse lapse vanust.
+  * [Lapse ütluse juures kuvatakse lapse vanust](https://github.com/koodid/kidsa/commit/fb20d9d308929a0014c7bcde003f3e143a53291f).
   * Uue lapse lisamisel on sünnipäeva lisamine kohustuslik.
-  * Lapse lisamisel kontrollitakse, et tegu oleks reaalse kuupäevaga.
+  * Lapse lisamisel kontrollitakse, et tegu oleks reaalse kuupäevaga. [(Sünnipäevaga seotud täiendused)](https://github.com/koodid/kidsa/commit/b83f1a1bd48f2c3c01bda0811de2a07d54d16c9e)
   * Uue konto loomisel kontrollitakse kasutajanime unikaalsust.
   * Uue konto loomisel kontrollitakse parooli ja teist korda sisestatud parooli vastavust.
-  * Uue konto loomisel kontrollitakse e-maili aadressi valiidsust.
+  * Uue konto loomisel kontrollitakse e-maili aadressi valiidsust. [(Kõik uue konto loomisega seotud valideerimised)](https://github.com/koodid/kidsa/commit/781eea4cc6e06ec254e141b653920abd2da81b27)
   * Kõik veateated on tõlgitud ka eesti keelde.
-* Lisatud sisukaart (WCAG)
-* * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
+* Lisatud [sisukaart](https://github.com/koodid/kidsa/commit/6ff64794a4d1d4bdf0a7d92b2e4b078eae4d40a1) (WCAG)
+* WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
