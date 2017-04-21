@@ -1,4 +1,4 @@
-###Veebirakenduse **registreeritud kasutajana** tahan ma …:
+### Veebirakenduse **registreeritud kasutajana** tahan ma …:
 1. … kirja panna ja salvestada oma laste väljaütlemised, et ma saaksin neid aastate pärast meenutada.
 1. … oma laste ütluseid alla laadida (pdf) ja soovi korral välja trükkida, et ma saaksin paberkandjal neid ütluseid mälestusena säilitada ja lastele pärandada.
 1. … eristada erinevate laste ütluseid, et näha konkreetse lapse ütluseid ja neid soovi korral alla laadida.
