@@ -49,3 +49,6 @@
   * Kõik veateated on tõlgitud ka eesti keelde.
 * Lisatud [sisukaart](https://github.com/koodid/kidsa/commit/6ff64794a4d1d4bdf0a7d92b2e4b078eae4d40a1) (WCAG)
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
+
+## 5. etapp
+* ...
