@@ -51,4 +51,5 @@
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
 ## 5. etapp
-* ...
+* Esitatavaid võtteid pole
+
