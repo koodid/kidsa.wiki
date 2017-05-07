@@ -53,7 +53,7 @@
 ## 5. etapp
 * Esitatavaid võtteid ja täiendusi pole
 
-## 6. etapp
+## [6. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-6)
 * 3.2. [Optimeerimine](https://github.com/koodid/kidsa/wiki/Optimeerimine)
 * 3.4. [Jõudlustestid](https://github.com/koodid/kidsa/wiki/J%C3%B5udlustestid)
 * Lisatud funktsionaalsused:
