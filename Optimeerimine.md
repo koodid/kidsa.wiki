@@ -1,11 +1,15 @@
 ### Optimeerimise eelsed näitajad
-* alla laetavate elementide arv, alla laetud elementide mahud, järjekord ja nende alla laadimiseks kulunud aeg
-* mõned agregaatnäitajad (nt. PageSpeed indeks, lehe esitamiseks kulunud aeg)
+
+![](https://cloud.githubusercontent.com/assets/16835566/25784574/7d3e55a0-3378-11e7-9a67-c57f61ecdacc.png)
 
 
-### Lahendused
-* Lahendused, mida soovitati kasutada lehe optimeerimiseks või mille kasutamist kaaluti optimeerimise käigus.
-* Põhjendus lahenduse kasutamiseks või mittekasutamiseks. Kui võeti kasutusele, siis kuidas mõjutas punktis 1 olevaid näitajaid.
+![](https://cloud.githubusercontent.com/assets/16835566/25784576/7d3ee9ac-3378-11e7-9fe1-64ab34e95c5a.png)
+
+### Soovitatud ja kasutatud lahendused
+![](https://cloud.githubusercontent.com/assets/16835566/25784575/7d3e8c0a-3378-11e7-8397-fb22c48c88c5.png)
 
 ### Rakenduse optimeerimisele järgnenud seisu näitajad
-* Näitajad + saadud võit võrreldes algseisuga.
+![](https://cloud.githubusercontent.com/assets/16835566/25784578/7d40dff0-3378-11e7-87ed-0c3c673436b7.png)
+
+
+![](https://cloud.githubusercontent.com/assets/16835566/25784577/7d3fa55e-3378-11e7-92b5-965258145270.png)
