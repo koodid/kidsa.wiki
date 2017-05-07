@@ -54,5 +54,11 @@
 * Esitatavaid võtteid ja täiendusi pole
 
 ## 6. etapp
-* ...
+* 3.2. [Optimeerimine](https://github.com/koodid/kidsa/wiki/Optimeerimine)
+* 3.4. [Jõudlustestid](https://github.com/koodid/kidsa/wiki/J%C3%B5udlustestid)
+* Lisatud funktsionaalsused:
+  * Postituse meeldivaks märkimise võimalus
+  * "Meeldimiste" kuvamine postituse juures
+  * Laste andmete muutmise ja kustutamise võimalus
+  * Konto kustutamise võimalus
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
