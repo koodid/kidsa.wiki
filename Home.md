@@ -62,4 +62,6 @@
   * Laste andmete muutmise ja kustutamise võimalus
   * Konto kustutamise võimalus
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
+
+## 7. etapp
 * 3.3. [Automaattestid](https://youtu.be/0xY_qhj_0fQ)
