@@ -63,6 +63,6 @@
   * Konto kustutamise võimalus
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
-## 7. etapp
+## [7. etapp](https://github.com/koodid/kidsa/releases/tag/etapp-7)
 * 3.3. [Automaattestid](https://github.com/koodid/kidsa/wiki/Automaattestid)
 * Täiendatud kujundus ja veahaldus.
