@@ -65,3 +65,4 @@
 
 ## 7. etapp
 * 3.3. [Automaattestid](https://youtu.be/0xY_qhj_0fQ)
+* Täiendatud kujundus ja veahaldus.
