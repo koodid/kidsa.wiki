@@ -64,5 +64,5 @@
 * WCAG validaatoriga testitud: teadaolevad probleemid puuduvad, potentsiaalsed probleemid on läbi töötatud ning probleemi olemasolul parandatud. 
 
 ## 7. etapp
-* 3.3. [Automaattestid](https://youtu.be/0xY_qhj_0fQ)
+* 3.3. [Automaattestid](https://github.com/koodid/kidsa/wiki/Automaattestid)
 * Täiendatud kujundus ja veahaldus.
